@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f2f4f8; /* Takiplus tarzı klasik açık gri arkaplan */
+    color: #333;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Header */
+.header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    padding: 15px 0;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #222;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo i { color: #ff0000; font-size: 1.8rem; }
+.logo span { color: #ff0000; }
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    margin-left: 20px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.nav-links a.active, .nav-links a:hover {
+    color: #ff0000;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    background-color: #e9ecef;
+    padding: 12px 0;
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+.breadcrumb a {
+    color: #0056b3;
+    text-decoration: none;
+}
+
+.breadcrumb span {
+    color: #495057;
+}
+
+/* Sayfa Başlığı */
+.page-title {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.page-title h1 {
+    font-size: 2.2rem;
+    color: #212529;
+    margin-bottom: 10px;
+}
+
+.page-title p {
+    color: #6c757d;
+    font-size: 1.05rem;
+}
+
+/* Paket Kartları */
+.packages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.package-card {
+    background: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+    border-top: 4px solid #ff0000; /* YouTube Kırmızısı Üst Çizgi */
+    padding: 30px 20px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.package-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.package-card.popular {
+    border-top: 4px solid #ff9800; /* Popüler paket için turuncu */
+    transform: scale(1.03);
+}
+
+.popular-badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ff9800;
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.card-header h3 {
+    font-size: 1.1rem;
+    color: #495057;
+    margin-bottom: 10px;
+}
+
+.amount {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #212529;
+}
+
+.amount span {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #6c757d;
+}
+
+.price {
+    background-color: #f8f9fa;
+    padding: 10px;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #28a745; /* Klasik Yeşil Fiyat Rengi */
+    border-radius: 5px;
+    margin: 20px 0;
+}
+
+.features {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.features li {
+    padding: 10px 0;
+    border-bottom: 1px dashed #e9ecef;
+    font-size: 0.95rem;
+    color: #495057;
+}
+
+.features li:last-child { border-bottom: none; }
+.features li i { color: #28a745; margin-right: 8px; }
+
+.buy-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #ff0000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.buy-btn:hover { background-color: #cc0000; }
+
+/* Checkout Form (Gizli Başlar) */
+.checkout-wrapper {
+    display: none; /* JavaScript ile görünür olacak */
+    margin-bottom: 60px;
+}
+
+.checkout-box {
+    background: #ffffff;
+    max-width: 600px;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border: 1px solid #dee2e6;
+    overflow: hidden;
+}
+
+.checkout-header {
+    background-color: #f8f9fa;
+    padding: 15px 20px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.checkout-header h2 { font-size: 1.2rem; color: #343a40; }
+
+.checkout-body { padding: 30px; }
+
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; font-weight: 600; margin-bottom: 8px; color: #495057; }
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 1rem;
+    outline: none;
+}
+.form-group input:focus { border-color: #80bdff; }
+.readonly-input { background-color: #e9ecef; color: #495057; font-weight: 600; cursor: not-allowed; }
+
+.order-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #e6f4ea;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    border: 1px solid #c3e6cb;
+}
+
+.order-summary span { font-weight: 600; color: #155724; }
+.order-summary strong { font-size: 1.4rem; color: #28a745; }
+
+.submit-order-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #28a745; /* Siparişi Tamamla Yeşili */
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.submit-order-btn:hover { background-color: #218838; }
+
+.ssl-notice {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #ffffff;
+    border-top: 1px solid #dee2e6;
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+    .packages-grid { grid-template-columns: 1fr; }
+}
